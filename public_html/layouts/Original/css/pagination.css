@@ -1,0 +1,65 @@
+.pagination-glass {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.pagination {
+    display: flex;
+    list-style: none;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pagination li {
+    transition: all 0.3s ease;
+}
+
+.pagination li a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 36px;
+    height: 36px;
+    padding: 0 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #fff;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.pagination li a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* صفحه فعال */
+.pagination li.active a {
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    color: #fff;
+    box-shadow: 0 0 12px rgba(255, 152, 0, 0.6);
+}
+
+/* دکمه غیرفعال */
+.pagination li.disabled a {
+    background: rgba(255, 255, 255, 0.05);
+    color: #777;
+    cursor: not-allowed;
+}
+
+.icon {
+    width: 18px;
+    height: 18px;
+    stroke-width: 2.5;
+}
+
+.disabled-icon {
+    stroke: #777;
+}
